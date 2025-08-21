@@ -1,0 +1,14 @@
+artifact_uri: file:C:/Personal/sight-sound-agent/mlruns/317191710409247459/09e95af3791b4f73af2d32085eabd4da/artifacts
+end_time: 1755776662025
+entry_point_name: ''
+experiment_id: '317191710409247459'
+lifecycle_stage: active
+run_id: 09e95af3791b4f73af2d32085eabd4da
+run_name: audio-20250821-171421
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755776661788
+status: 3
+tags: []
+user_id: Nimantha_200017
