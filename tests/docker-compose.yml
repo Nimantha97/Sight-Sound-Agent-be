@@ -1,0 +1,26 @@
+version: '3.8'
+
+services:
+  frontend:
+    build: ./path/to/frontend-repo  # Adjust path
+    ports:
+      - "3000:80"  # React on 3000
+    depends_on:
+      - backend
+
+  backend:
+    build: ./path/to/backend-repo  # Adjust path
+    ports:
+      - "8000:8000"
+    environment:
+      - API_KEY=your_local_key  # For testing; replace with your .env vars
+
+  nginx:
+    image: nginx:alpine
+    ports:
+      - "80:80"
+    volumes:
+      - ./nginx.conf:/etc/nginx/conf.d/default.conf:ro
+    depends_on:
+      - frontend
+      - backend
